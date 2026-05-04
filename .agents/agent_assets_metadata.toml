@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "bSQ1v5Sc-vXzlb2S8P7K2"
+uri = "file://artifacts/vip-tent-service/public/hero-tent.png"
+type = "image"
+title = "elegant tent setup"
+
+[[generated]]
+id = "Sp1bPvmKap7dVF7Zmcy3O"
+uri = "file://artifacts/vip-tent-service/public/gallery-1.png"
+type = "image"
+title = "wedding tent interior"
+
+[[generated]]
+id = "HxhA_m5_9W6GS7lTnNfxH"
+uri = "file://artifacts/vip-tent-service/public/gallery-2.png"
+type = "image"
+title = "corporate event tent"
+
+[[generated]]
+id = "uwCgsp7AvHrALEmR1yRUI"
+uri = "file://artifacts/vip-tent-service/public/gallery-3.png"
+type = "image"
+title = "party tent dusk"
+
+[[generated]]
+id = "H9rdkd72TsHa2FfvzRx_l"
+uri = "file://artifacts/vip-tent-service/public/gallery-4.png"
+type = "image"
+title = "banquet tent setup"
+
+[[generated]]
+id = "EKwh8OZrJAQTSYY4aSjcl"
+uri = "file://artifacts/vip-tent-service/public/gallery-5.png"
+type = "image"
+title = "small backyard tent"
+
+[[generated]]
+id = "K3ZOloCLMelKKqpiQjs0m"
+uri = "file://artifacts/vip-tent-service/public/gallery-6.png"
+type = "image"
+title = "grand VIP tent"
