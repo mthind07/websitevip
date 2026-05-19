@@ -55,7 +55,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-sm font-bold text-gray-900 uppercase tracking-wider mb-1">Email</h3>
-                  <p className="text-gray-600 font-medium">bookings@viptentservice.com</p>
+                  <p className="text-gray-600 font-medium">viptentservice@gmail.com</p>
                 </div>
               </div>
             </div>
