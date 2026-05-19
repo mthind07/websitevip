@@ -26,12 +26,11 @@ export default function Home() {
               <Link href="/gallery">View Gallery</Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="text-lg px-8 py-6 rounded-none bg-transparent text-white hover:bg-white hover:text-black border-2 border-white font-bold">
-              <Link href="/contact">Book Now</Link>
+              <Link href="/contact">Contact Us</Link>
             </Button>
           </div>
         </div>
       </section>
-
       {/* Two Column Mission Section */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
