@@ -45,7 +45,7 @@ export default function Home() {
                 Since our founding, we have believed that the foundation of any great outdoor event is a spectacular space. We don't just rent tents; we build venues. Our dedicated team of professionals ensures every detail is perfect, so you can focus on making memories.
               </p>
               <Button asChild className="rounded-none bg-gray-900 hover:bg-gray-800 text-white font-bold px-8">
-                <Link href="/prices">Explore Packages</Link>
+                <Link href="/availability">Explore Availability</Link>
               </Button>
             </div>
             <div className="relative aspect-[4/3] w-full">

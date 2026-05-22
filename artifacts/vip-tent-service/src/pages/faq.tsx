@@ -35,10 +35,6 @@ export default function FAQ() {
     {
       question: "Do you provide lighting and flooring?",
       answer: "Yes, we offer a wide range of lighting options from basic perimeter string lights to elegant chandeliers. We also provide various flooring options, including basic turf covers, wooden sub-floors, and premium dance floors."
-    },
-    {
-      question: "Is a permit required to setup a tent?",
-      answer: "Permit requirements vary by municipality and tent size. We are familiar with local regulations and will assist you in acquiring any necessary fire or building permits for your specific location."
     }
   ];
 
