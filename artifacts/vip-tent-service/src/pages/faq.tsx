@@ -10,7 +10,7 @@ export default function FAQ() {
   const faqs = [
     {
       question: "How far in advance should I book my tent?",
-      answer: "For standard events, we recommend booking 3-6 months in advance. For weddings or large corporate events during peak season (May-October), we advise booking 9-12 months ahead to ensure availability."
+      answer: "With VIP Tent Service you can book events from 1 year in advance to same day as well, depending on the scale of the event."
     },
     {
       question: "Do you provide setup and takedown?",
@@ -18,11 +18,11 @@ export default function FAQ() {
     },
     {
       question: "What weather conditions can your tents handle?",
-      answer: "Our premium tents are engineered to withstand significant weather, including heavy rain and moderate winds up to 60mph. However, for extreme weather events like severe storms or hurricanes, safety protocols may require evacuation or delayed setup."
+      answer: "Our premium tents are engineered to withstand significant weather, including heavy rain and moderate winds. However, for extreme weather events like severe storms or hurricanes, safety protocols may result in delayed setup and/or takedown."
     },
     {
       question: "Can tents be set up on concrete or asphalt?",
-      answer: "Absolutely. While staking into grass or dirt is standard, we use professional concrete weights or water barrels to safely secure tents on hard surfaces without causing damage."
+      answer: "Absolutely. While staking into grass or dirt is standard, we use water barrels to safely secure tents on hard surfaces without causing damage."
     },
     {
       question: "Do you offer climate control (heating/cooling)?",
@@ -30,11 +30,11 @@ export default function FAQ() {
     },
     {
       question: "What size tent do I need for my event?",
-      answer: "As a general rule, you need 15-20 square feet per person for a seated dinner, and 8-10 square feet per person for a standing cocktail reception. Our team will help you calculate the exact size needed based on your specific layout, including dance floors and buffet lines."
+      answer: "With permission from the booker, our team will visit the setup location on a date prior to installation to measure the space and verify it matches the size requested. If there is a discrepancy, the booker will be informed promptly so adjustments can be made."
     },
     {
       question: "Do you provide lighting and flooring?",
-      answer: "Yes, we offer a wide range of lighting options from basic perimeter string lights to elegant chandeliers. We also provide various flooring options, including basic turf covers, wooden sub-floors, and premium dance floors."
+      answer: "Yes, we do provide both lighting and flooring as part of our rental offerings to help complete your event setup."
     }
   ];
 
