@@ -11,19 +11,19 @@ import retirementImg from "@assets/family-celebratio-retirement-party-outside-70
 
 const specializations = [
   {
-    icon: Armchair,
-    title: "Chairs",
-    desc: "Choose from a wide selection of seating options — from fold-up chairs available in a variety of colours to elegant clear Chiavari chairs. Whatever the occasion calls for, we have the right seat.",
-  },
-  {
     icon: Tent,
     title: "Tents",
     desc: "From intimate 10×10 setups to massive 40×140 structures, our tent inventory scales to your event. Built for all weather conditions so your celebration never has to pause.",
   },
   {
-    icon: Table2,
-    title: "Tables",
-    desc: "Struggling to decide between round or rectangle? Don't worry — we have them all! Mix and match to create the perfect layout for your space and guest count.",
+    icon: Sparkles,
+    title: "Decorative Items",
+    desc: "Take your event from ordinary to extraordinary. Our decorative inventory is designed to elevate every corner of your function and leave a lasting impression on every guest.",
+  },
+  {
+    icon: Armchair,
+    title: "Chairs",
+    desc: "Choose from a wide selection of seating options — from fold-up chairs available in a variety of colours to elegant clear chairs. Whatever the occasion calls for, we have the right seat.",
   },
   {
     icon: Package,
@@ -31,9 +31,9 @@ const specializations = [
     desc: "The finishing touches make all the difference. We offer carpet and flooring, heaters, fans, and even a mini bar setup to keep your guests comfortable and the party going all night long.",
   },
   {
-    icon: Sparkles,
-    title: "Decorative Items",
-    desc: "Take your event from ordinary to extraordinary. Our decorative inventory is designed to elevate every corner of your function and leave a lasting impression on every guest.",
+    icon: Table2,
+    title: "Tables",
+    desc: "Struggling to decide between round or rectangle? Don't worry — we have them all! Mix and match to create the perfect layout for your space and guest count.",
   },
   {
     icon: PartyPopper,
@@ -56,6 +56,7 @@ const eventTypes = [
   {
     label: "Religious Functions",
     img: religiousImg,
+    contain: true,
   },
   {
     label: "Retirements",
@@ -138,11 +139,11 @@ export default function Availability() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {eventTypes.map((ev, idx) => (
               <div key={idx} className="group relative overflow-hidden shadow-sm border border-gray-200" data-testid={`event-type-${idx}`}>
-                <div className="aspect-[4/3] w-full overflow-hidden">
+                <div className={`aspect-[4/3] w-full overflow-hidden ${ev.contain ? "bg-white" : ""}`}>
                   <img
                     src={ev.img}
                     alt={ev.label}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className={`w-full h-full transition-transform duration-500 group-hover:scale-105 ${ev.contain ? "object-contain p-2" : "object-cover"}`}
                   />
                 </div>
                 <div className="bg-white border-t-2 border-primary p-4 text-center">
