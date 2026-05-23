@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/layout";
+import missionImg from "@assets/20220914_223847.jpg";
 
 export default function Home() {
   return (
@@ -51,7 +52,7 @@ export default function Home() {
             <div className="relative aspect-[4/3] w-full">
               <div className="absolute inset-4 border-2 border-primary z-0 translate-x-4 translate-y-4"></div>
               <img 
-                src="/gallery-1.png" 
+                src={missionImg} 
                 alt="Beautiful event tent interior" 
                 className="relative z-10 w-full h-full object-cover shadow-2xl"
               />
