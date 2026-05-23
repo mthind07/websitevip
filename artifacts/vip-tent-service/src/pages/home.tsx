@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/layout";
-import missionImg from "@assets/20220914_223847.jpg";
+import missionImg from "@assets/20200804_131805_1779568098497.jpg";
 
 export default function Home() {
   return (
